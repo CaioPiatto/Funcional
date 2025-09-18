@@ -1,3 +1,5 @@
+package Exercicio01;
+
 import java.util.Arrays;
 import java.util.List;
 
@@ -11,5 +13,7 @@ public class Exercicio01 {
                 .map(String::toUpperCase)
                 .sorted()
                 .forEach(System.out::println);
+
+
     }
 }

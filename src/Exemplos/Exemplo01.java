@@ -1,3 +1,5 @@
+package Exemplos;
+
 import java.util.stream.IntStream;
 
 public class Exemplo01 {
@@ -20,5 +22,8 @@ public class Exemplo01 {
         int soma = fluxo.reduce(0, (total, i) -> total + i);
         System.out.println(soma);
 
+
+
     }
+
 }
